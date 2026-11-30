@@ -69,6 +69,29 @@ npx skills update
 
 ## Available Skills
 
+### create-minigame
+
+WeChat minigame (with Web / Douyin / Xiaohongshu multi-platform support) full-stack architecture & cold-start growth template, distilled from 《视差之幕》 and 《绒豆工坊》:
+
+- **Single-source UNIX architecture**: pure-function `src/core/`, isolated `src/platform.js`, `esbuild` (`es2017`) bundling, offline `wx-smoke.cjs` stub testing, optional code fortification, and WeChat DevTools CLI upload.
+- **Share & Viral Loop System ([share-playbook.md](src/create-minigame/references/share-playbook.md))**:
+  - **Deep-link level share cards**: `wx.shareAppMessage` with `lv=<index>` (or `mode=<m>&lv=<index>`) handled on both cold launch (`getLaunchOptionsSync`) and warm resume (`onShow`) so friends jump directly into that exact level.
+  - **Group challenge copy & 5:4 covers**: group-challenge hooks (e.g. `「关名」本群第 3，来超我`), dynamic `onShareAppMessage` provider for top-right `···` menu, 500×400 cover cropping, and `withShareTicket: true` capture.
+  - **Dual share channels & strict compliance**: `挑战群友` (`shareAppMessage`) + `晒图/朋友圈` (`showShareImageMenu({ needShowEntrance: true })`) with **zero forced/incentivized share gating** (微信运营规范 2.5.1).
+  - **Group leaderboard upgrade path**: never show an empty friend leaderboard in standalone mode; step-by-step migration to `openDataContext` + `wx.getGroupCloudStorage` once 小程序备案 & networked mode are ready.
+- **Retention, Analytics & Cold-Start Playbook**:
+  - Victory-page **「添加到我的小程序」guide card** (`favGuide.js`) pointing to the top-right `···` capsule (levels 1–3, dismissible, max 3 shows).
+  - Offline **We分析 (`wx.reportEvent`) funnel**: `game_enter → level_1_start → level_1_complete` + `share_action` / `share_open` / `fav_guide`.
+  - **First-3-levels polish before New Game Seed**, **搜一搜** keyword/cover checklist, and **15s highlight video + non-ad social copy** pipeline.
+
+Install directly:
+
+```bash
+npx skills add dante-dan/dan-skills --skill create-minigame
+# Or via Claude Code Plugin Marketplace:
+/plugin install create-minigame@dan-skills
+```
+
 ### insta-cut / insta360-select / insta-edit
 
 Three composable skills for the Insta360 workflow:

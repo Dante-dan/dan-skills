@@ -1,0 +1,8 @@
+{
+  "name": "create-minigame",
+  "description": "Full-stack WeChat minigame architecture and cold-start growth playbook (deep-link group challenge share cards, Add-to-My-Miniprogram guide card, We-Analytics level-1 funnel, search SEO, 15s highlight video pipeline).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dan"
+  }
+}

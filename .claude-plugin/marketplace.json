@@ -31,6 +31,14 @@
       "version": "1.0.0",
       "keywords": ["watermark", "dewatermark", "exif", "c2pa", "synthid", "image", "compress"],
       "category": "tools"
+    },
+    {
+      "name": "create-minigame",
+      "source": "./plugins/create-minigame",
+      "description": "WeChat minigame full-stack architecture and cold-start growth template: deep-link group challenge share cards, Add-to-My-Miniprogram guide card, We-Analytics level-1 funnel, search SEO, and 15s highlight video workflow.",
+      "version": "1.0.0",
+      "keywords": ["minigame", "wechat", "game", "share", "growth", "analytics", "template"],
+      "category": "development"
     }
   ]
 }

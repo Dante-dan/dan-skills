@@ -1,0 +1,1 @@
+../../../../src/create-minigame/SKILL.md
